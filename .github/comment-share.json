@@ -44,51 +44,19 @@
     20492
   ],
   "session_parsers/parse_session.py": [
-    53267,
-    167576
+    48224,
+    165540
   ],
   "tests/_util.py": [
     1155,
     2920
   ],
   "tests/test_package_contract.py": [
-    1569,
-    5713
-  ],
-  "tests/test_parse_codex.py": [
-    2990,
-    16416
-  ],
-  "tests/test_parse_session_bg_delivery.py": [
-    3062,
-    10824
-  ],
-  "tests/test_parse_session_bg_tasks.py": [
-    729,
-    4544
+    825,
+    5424
   ],
   "tests/test_parse_session_cli.py": [
-    12075,
-    48813
-  ],
-  "tests/test_parse_session_extract.py": [
-    7160,
-    41625
-  ],
-  "tests/test_parse_session_latency.py": [
-    8560,
-    42721
-  ],
-  "tests/test_parse_session_reports.py": [
-    2347,
-    10211
-  ],
-  "tests/test_parse_session_reports_extra.py": [
-    6391,
-    39823
-  ],
-  "tests/test_parse_wire.py": [
-    4168,
-    19860
+    6509,
+    37480
   ]
 }
