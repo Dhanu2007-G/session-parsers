@@ -1,19 +1,19 @@
 {
   ".github/dependabot.yml": [
-    1161,
-    1535
+    1044,
+    1568
   ],
   ".github/workflows/actionlint.yml": [
-    1954,
-    3192
+    1935,
+    3247
   ],
   ".github/workflows/codeql.yml": [
-    1619,
-    2413
+    1342,
+    2220
   ],
   ".github/workflows/lint.yml": [
-    639,
-    1778
+    575,
+    1635
   ],
   ".github/workflows/pr-gate.yml": [
     408,
@@ -24,8 +24,8 @@
     2393
   ],
   ".github/workflows/tag.yml": [
-    2798,
-    5708
+    2719,
+    6762
   ],
   ".github/workflows/tests.yml": [
     2539,
