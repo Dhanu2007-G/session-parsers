@@ -3,7 +3,8 @@
   "cells": {
     "macos-latest-py3.14": {
       "tests/test_package_contract.py": [
-        2.14
+        2.14,
+        3.53
       ],
       "tests/test_parse_codex.py": [
         0.01
@@ -310,7 +311,8 @@
         0.18
       ],
       "tests/test_parse_session_reports_extra.py": [
-        1.5
+        1.5,
+        0.34
       ],
       "tests/test_parse_session_task_notifications.py": [
         0.34
