@@ -218,7 +218,8 @@
     "windows-latest-py3.14": {
       "tests/test_package_contract.py": [
         3.4,
-        1.88
+        1.88,
+        3.79
       ],
       "tests/test_parse_codex.py": [
         0.04
@@ -272,7 +273,8 @@
     "windows-latest-py3.15": {
       "tests/test_package_contract.py": [
         3.32,
-        1.92
+        1.92,
+        5.29
       ],
       "tests/test_parse_codex.py": [
         0.03
@@ -287,7 +289,8 @@
         0.01
       ],
       "tests/test_parse_session_bg_delivery.py": [
-        0.11
+        0.11,
+        2.31
       ],
       "tests/test_parse_session_bg_shell_errors.py": [
         0.03
@@ -296,16 +299,19 @@
         0.06
       ],
       "tests/test_parse_session_cli.py": [
-        0.57
+        0.57,
+        4.46
       ],
       "tests/test_parse_session_costs.py": [
         0.02
       ],
       "tests/test_parse_session_extract.py": [
-        0.57
+        0.57,
+        1.97
       ],
       "tests/test_parse_session_latency.py": [
-        1.23
+        1.23,
+        2.27
       ],
       "tests/test_parse_session_queued_user.py": [
         0.19
