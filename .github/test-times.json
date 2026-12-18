@@ -57,7 +57,8 @@
     },
     "macos-latest-py3.15": {
       "tests/test_package_contract.py": [
-        1.69
+        1.69,
+        2.89
       ],
       "tests/test_parse_codex.py": [
         0.01
@@ -216,7 +217,8 @@
     },
     "windows-latest-py3.14": {
       "tests/test_package_contract.py": [
-        3.4
+        3.4,
+        1.88
       ],
       "tests/test_parse_codex.py": [
         0.04
@@ -269,7 +271,8 @@
     },
     "windows-latest-py3.15": {
       "tests/test_package_contract.py": [
-        3.32
+        3.32,
+        1.92
       ],
       "tests/test_parse_codex.py": [
         0.03
@@ -318,7 +321,8 @@
         0.34
       ],
       "tests/test_parse_wire.py": [
-        1.1
+        1.1,
+        0.09
       ]
     }
   }
